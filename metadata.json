@@ -1,0 +1,5 @@
+{
+  "name": "TWC Support Agent",
+  "description": "A support agent for TWC that answers questions based on their knowledge base.",
+  "requestFramePermissions": []
+}
